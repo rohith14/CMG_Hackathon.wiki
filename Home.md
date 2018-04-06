@@ -10,4 +10,4 @@
 ```MATLAB
 >>test_training_example_MATLAB
 ```
-
+![alt tag](https://user-images.githubusercontent.com/11076410/38442281-d1abb526-39b5-11e8-8821-64d0e0d7bf95.png)
